@@ -1,0 +1,7 @@
+# build leftovers (never commit)
+flipper-app/.vscode/
+flipper-app/dist/
+__pycache__/
+*.pyc
+*.egg-info/
+plugin/host-bridge/build/

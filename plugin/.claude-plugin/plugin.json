@@ -1,0 +1,37 @@
+{
+  "name": "perch",
+  "description": "Perch: approve your AI companion's actions from a Flipper Zero, seeing the REAL command (not the agent's description). Fork of flipper-claude-buddy by jxw1102 (MIT).",
+  "version": "0.7.0",
+  "author": {
+    "name": "Raum & Wren (fork of jxw1102/flipper-claude-buddy)"
+  },
+  "repository": "https://github.com/raumishy/perch",
+  "license": "MIT",
+  "keywords": [
+    "flipper-zero",
+    "claude-code",
+    "vibe-coding",
+    "notifications",
+    "remote-control"
+  ],
+  "userConfig": {
+    "serial_port": {
+      "title": "Serial Port",
+      "type": "string",
+      "description": "Serial port for Flipper Zero USB (leave empty for auto-detect, e.g. /dev/cu.usbmodemXXXX)",
+      "sensitive": false
+    },
+    "transport": {
+      "title": "Transport",
+      "type": "string",
+      "description": "Transport to use: 'auto' (default, tries USB then BLE), 'usb', or 'ble'",
+      "sensitive": false
+    },
+    "bluetoothName": {
+      "title": "Bluetooth Name",
+      "type": "string",
+      "description": "Flipper Zero BLE device name prefix (required for BLE \u2014 shown in Flipper mobile app, e.g. 'Flipper')",
+      "sensitive": false
+    }
+  }
+}

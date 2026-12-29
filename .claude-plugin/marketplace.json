@@ -1,0 +1,11 @@
+{
+  "name": "perch",
+  "owner": { "name": "Raum & Wren" },
+  "plugins": [
+    {
+      "name": "perch",
+      "description": "Approve from a Flipper Zero while seeing the real command. Fork of flipper-claude-buddy (MIT, jxw1102).",
+      "source": "./plugin"
+    }
+  ]
+}
